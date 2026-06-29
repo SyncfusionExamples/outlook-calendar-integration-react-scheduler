@@ -1,6 +1,6 @@
-# outlook-calendar-integration-react-scheduler
+# How to Integrate Outlook Calender with React Scheduler
 
-A React-based scheduling application that seamlessly integrates with Microsoft Outlook calendar, enabling users to view, manage, and synchronize their calendar events using Syncfusion's powerful React Scheduler component.
+A React-based scheduling application that seamlessly integrates with Microsoft Outlook calendar, enabling users to view, manage, and synchronize their calendar events using [React Scheduler](https://www.syncfusion.com/react-components/react-scheduler) component.
 
 ## Features
 
@@ -14,7 +14,6 @@ A React-based scheduling application that seamlessly integrates with Microsoft O
 
 - **Node.js**: Version 18 or higher
 - **Microsoft Account**: A personal Microsoft account or Microsoft work/school account with Outlook calendar access
-- **Basic JavaScript/React Knowledge**: Familiarity with React development fundamentals
 - **Microsoft App Registration**: Azure AD application credentials for OAuth authentication
 
 ## Installation
